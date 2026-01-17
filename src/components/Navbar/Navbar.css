@@ -68,6 +68,7 @@ nav ul li {
   .menu-icon{
     display: block;
     font-size: 25px;
+    width: 25px;
     cursor: pointer;
   }
 

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import "./Navbar.css";
 import logo from "../../assets/logo.png";
 import { Link } from "react-scroll";
+import menu_icon from '../../assets/menu-icon.png'
 
 const Navbar = () => {
   const [sticky, setSticky] = useState(false);
@@ -55,7 +56,8 @@ const Navbar = () => {
           </button>
         </li>
       </ul>
-      <i className="fas fa-bars-staggered menu-icon" onClick={toggleMenu}></i>
+     {/*  <i className="fas fa-bars-staggered menu-icon" onClick={toggleMenu}></i> */}
+      <img src={menu_icon} alt="" className="menu-icon" onClick={toggleMenu} />
     </nav>
   );
 };
